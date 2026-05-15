@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaos &amp; Cogs — Wiki</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Exo+2:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Chaos &amp; Cogs</div>
+    <div class="logo-sub">Wiki Interativa com IA · Forge 1.20.1</div>
+    <div class="badge-count">⚙️ 148 mods · Clique em qualquer mod para ver o tutorial gerado por IA</div>
+  </header>
+
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="🔍 Buscar mod..." oninput="filterMods(this.value)">
+      </div>
+      <div id="modList"></div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main" id="mainPanel">
+      <div class="welcome" id="welcomeScreen">
+        <div class="welcome-icon">⚙️</div>
+        <h2>Bem-vindo à Wiki</h2>
+        <p>Selecione qualquer mod na lista ao lado para gerar um tutorial completo com IA — explicação, como começar, dicas e muito mais.</p>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
